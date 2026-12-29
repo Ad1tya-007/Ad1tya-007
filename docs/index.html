@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aditya Kulkarni · 3D contributions</title>
+    <meta
+      name="description"
+      content="Interactive 3D GitHub contribution city for Ad1tya-007, built from live public contribution data."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <p class="crumb">
+        <a href="https://github.com/Ad1tya-007">Ad1tya-007</a>
+        <span>/</span>
+        contribution city
+      </p>
+
+      <section class="panel" aria-label="3D contribution calendar">
+        <div class="toolbar">
+          <div class="heading">
+            <span class="mark" aria-hidden="true"></span>
+            <h1>
+              <span id="total-heading">—</span>
+              contributions
+              <span class="muted">in the last year</span>
+            </h1>
+            <p class="settings">Contribution settings</p>
+          </div>
+          <div class="controls">
+            <button type="button" id="log-scale" aria-pressed="false">
+              <span class="box" aria-hidden="true"></span>
+              Log scale
+            </button>
+            <button type="button" id="flatten" aria-pressed="false">
+              <span class="box" aria-hidden="true"></span>
+              Flatten
+            </button>
+            <button type="button" id="reset" disabled>Reset</button>
+          </div>
+        </div>
+
+        <div class="stage" id="stage">
+          <canvas id="city" aria-label="Isometric 3D contribution city. Drag to rotate."></canvas>
+          <div class="hint">Drag to rotate</div>
+          <div class="tooltip" id="tooltip" hidden></div>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <header>
+              <span class="icon cube" aria-hidden="true"></span>
+              <h2>Contributions</h2>
+              <p class="range" id="range-label"></p>
+            </header>
+            <div class="metrics">
+              <div>
+                <p class="label">Total</p>
+                <p class="value" id="stat-total">—</p>
+                <p class="sub" id="stat-avg"></p>
+              </div>
+              <div>
+                <p class="label">This week</p>
+                <p class="value" id="stat-week">—</p>
+                <p class="sub" id="stat-week-range"></p>
+              </div>
+              <div>
+                <p class="label">Best day</p>
+                <p class="value" id="stat-best">—</p>
+                <p class="sub" id="stat-best-date"></p>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <header>
+              <span class="icon flame" aria-hidden="true"></span>
+              <h2>Streaks</h2>
+            </header>
+            <div class="metrics two">
+              <div>
+                <p class="label">Longest</p>
+                <p class="value" id="stat-longest">—</p>
+                <p class="sub" id="stat-longest-range"></p>
+              </div>
+              <div>
+                <p class="label">Current</p>
+                <p class="value" id="stat-current">—</p>
+                <p class="sub" id="stat-current-range"></p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="heatmap-wrap">
+          <div class="months" id="months"></div>
+          <div class="heatmap-body">
+            <div class="weekdays" aria-hidden="true">
+              <span></span>
+              <span>Mon</span>
+              <span></span>
+              <span>Wed</span>
+              <span></span>
+              <span>Fri</span>
+              <span></span>
+            </div>
+            <div class="heatmap" id="heatmap" role="img" aria-label="Contribution heatmap"></div>
+          </div>
+          <div class="legend">
+            <a href="https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/managing-contribution-settings-on-your-profile/why-are-my-contributions-not-showing-up-on-my-profile">
+              Learn how we count contributions
+            </a>
+            <div class="scale">
+              <span>Less</span>
+              <i data-level="0"></i>
+              <i data-level="1"></i>
+              <i data-level="2"></i>
+              <i data-level="3"></i>
+              <i data-level="4"></i>
+              <span>More</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
