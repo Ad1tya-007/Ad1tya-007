@@ -70,7 +70,7 @@ A 3D view of my public GitHub contributions. Taller, brighter towers are busier 
 - [Material UI](https://github.com/mui/material-ui) — React component library
 
 <p>
-  <a href="https://www.linkedin.com/in/aditya-kulkarni-a4a46523a/"><img src="https://img.shields.io/badge/-%20-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/aditya-kulkarni-a4a46523a/"><img src="./assets/linkedin-icon.svg" alt="LinkedIn" height="28" /></a>
   <a href="mailto:adityakul0314@gmail.com"><img src="https://img.shields.io/badge/-%20-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://ad1tya-007.github.io/portfolio/"><img src="https://img.shields.io/badge/-%20-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://leetcode.com/u/Ad1tya-007/"><img src="https://img.shields.io/badge/-%20-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
