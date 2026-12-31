@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -90,6 +91,10 @@ def main() -> None:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     print(f"Wrote {OUT} ({total} contributions, {len(days)} days)")
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from render_monthly_bars import main as render_monthly_bars
+
+    render_monthly_bars()
 
 
 if __name__ == "__main__":

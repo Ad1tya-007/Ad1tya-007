@@ -4,18 +4,12 @@
 
 **Full Stack Developer** · Vancouver, BC · Software Engineer at Bridgemark Advisors
 
-I build full-stack products across frontend, backend, and AI. Computing Science graduate from Simon Fraser University.
-
 <p>
   <a href="https://ad1tya-007.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/aditya-kulkarni-a4a46523a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:adityakul0314@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://leetcode.com/u/Ad1tya-007/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 </p>
-
-## About Me
-
-I am a recent grad CS student from Simon Fraser University with a strong passion for full-stack web development and currently a Software Engineer at Bridgemark. Throughout my academic journey and various hands-on projects, I have gained comprehensive experience building dynamic, user-focused applications. My work spans both frontend, backend development and AI, where I focus on creating scalable, efficient solutions that enhance user experiences.
 
 ## Contribution city
 
@@ -24,6 +18,8 @@ A 3D view of my public GitHub contributions. Taller, brighter towers are busier 
 <a href="https://ad1tya-007.github.io/Ad1tya-007/">
   <img src="./assets/contribution-3d-preview.png" alt="3D contribution city for Ad1tya-007. Open the interactive view." width="100%" />
 </a>
+
+<img src="./assets/monthly-contributions.svg" alt="Monthly public contributions for 2026, January through December." width="100%" />
 
 <p align="center">
   <a href="https://ad1tya-007.github.io/Ad1tya-007/"><strong>Open the interactive 3D contribution view →</strong></a>
@@ -49,24 +45,20 @@ A 3D view of my public GitHub contributions. Taller, brighter towers are busier 
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://interview-prep-livid.vercel.app/">InterviewPrep</a></strong><br />
-      AI-powered interview platform for generating and practicing interviews.<br />
       <a href="https://interview-prep-livid.vercel.app/">Live</a> · <a href="https://github.com/Ad1tya-007/interview-prep">Repo</a>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://prodlines.vercel.app/">Prodlines</a></strong><br />
-      Dashboard for production code ownership. Only merged code counts.<br />
       <a href="https://prodlines.vercel.app/">Live</a> · <a href="https://github.com/Ad1tya-007/prodlines">Repo</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://www.npmjs.com/package/@adityakul0314/wacli">WhatsApp CLI</a></strong><br />
-      Send WhatsApp messages from the terminal with <code>wacli</code>.<br />
       <a href="https://www.npmjs.com/package/@adityakul0314/wacli">npm</a> · <a href="https://github.com/Ad1tya-007/whatsapp-cli">Repo</a>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://use-axiom.vercel.app/">Axiom</a></strong><br />
-      Multi-agent research engine that plans, gathers evidence, and writes a cited report.<br />
       <a href="https://use-axiom.vercel.app/">Live</a> · <a href="https://github.com/Ad1tya-007/Axiom">Repo</a>
     </td>
   </tr>
@@ -77,6 +69,9 @@ A 3D view of my public GitHub contributions. Taller, brighter towers are busier 
 - [Tweakcn](https://github.com/jnsahaj/tweakcn) — visual theme editor for shadcn/ui
 - [Material UI](https://github.com/mui/material-ui) — React component library
 
-## Contact Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/aditya-kulkarni-a4a46523a/) [![Email](https://img.shields.io/badge/Email-adityakul0314%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:adityakul0314@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-ad1tya--007.github.io-238636?style=flat-square&logo=googlechrome&logoColor=white)](https://ad1tya-007.github.io/portfolio/)
+<p>
+  <a href="https://www.linkedin.com/in/aditya-kulkarni-a4a46523a/"><img src="./assets/linkedin-icon.svg" alt="LinkedIn" height="28" /></a>
+  <a href="mailto:adityakul0314@gmail.com"><img src="https://img.shields.io/badge/-%20-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://ad1tya-007.github.io/portfolio/"><img src="https://img.shields.io/badge/-%20-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://leetcode.com/u/Ad1tya-007/"><img src="https://img.shields.io/badge/-%20-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+</p>

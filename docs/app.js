@@ -330,7 +330,8 @@
     heatmap.innerHTML = "";
     months.innerHTML = "";
     const compact = window.matchMedia("(max-width: 760px)").matches;
-    months.style.gridTemplateColumns = `repeat(${weeks.length}, ${compact ? 10 : 13}px)`;
+    // Match heatmap cell width so month labels stay over the correct weeks.
+    months.style.gridTemplateColumns = `repeat(${weeks.length}, ${compact ? 8 : 10}px)`;
 
     let lastMonth = "";
     weeks.forEach((week, i) => {

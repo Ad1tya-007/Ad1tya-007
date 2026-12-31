@@ -385,10 +385,15 @@ body {
     height: 8px;
   }
 
+  .months,
+  .heatmap,
+  .weekdays {
+    gap: 2px;
+  }
+
   .heatmap,
   .weekdays {
     grid-template-rows: repeat(7, 8px);
-    gap: 2px;
   }
 
   .weekdays {
